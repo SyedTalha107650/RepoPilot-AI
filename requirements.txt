@@ -1,0 +1,58 @@
+# =====================================
+# RepoPilot AI - Requirements
+# =====================================
+
+# LangChain & Agentic AI
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langgraph
+langgraph-checkpoint
+
+# # Ollama & Embeddings
+ollama
+
+# # Vector Database
+faiss-cpu
+
+# # Document Processing
+pypdf
+python-docx
+unstructured
+beautifulsoup4
+markdown
+chardet
+
+# # Git & GitHub Integration
+GitPython
+PyGithub
+
+# Environment & Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# File Processing & Utilities
+pathlib
+tqdm
+watchdog
+
+# Security & Validation
+detect-secrets
+bandit
+
+# User Interface (Optional)
+streamlit
+
+# # Logging & Terminal Output
+rich
+colorama
+
+# HTTP Requests
+requests
+httpx
+
+# Development & Testing
+pytest
+ipykernel

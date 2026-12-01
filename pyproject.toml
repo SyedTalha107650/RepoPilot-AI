@@ -1,0 +1,49 @@
+[project]
+name = "repopilot-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Syed Talha Ali Shah", email = "syedtalhaa1076@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "bandit>=1.9.4",
+    "beautifulsoup4>=4.15.0",
+    "chardet>=7.7.0",
+    "colorama>=0.4.6",
+    "detect-secrets>=1.5.0",
+    "faiss-cpu>=1.16.0",
+    "gitpython>=3.2.1",
+    "httpx>=0.29.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-ollama>=1.2.0",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint>=4.3.2",
+    "markdown>=3.11.4",
+    "ollama>=0.6.3",
+    "pathlib>=1.0.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "pygithub>=2.10.0",
+    "pypdf>=7.2.0",
+    "pytest>=9.2.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+    "streamlit>=1.67.0",
+    "tqdm>=4.70.1",
+    "unstructured>=0.27.38",
+    "watchdog>=7.1.1",
+]
+
+[project.scripts]
+repopilot-ai = "repopilot_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
